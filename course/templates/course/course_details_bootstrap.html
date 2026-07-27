@@ -34,6 +34,17 @@
               <small class="text-muted"
                 >Questions : {{ lesson.questions.count }}</small
               >
+              <br />
+              {% if lesson.questions.count > 0 %}
+              <a
+                href="{% url 'course:submit_exam' lesson.id %}"
+                class="btn btn-primary btn-sm mt-2"
+              >
+                📝 Passer l'examen
+              </a>
+              {% else %}
+              <span class="badge bg-secondary mt-2">Aucune question</span>
+              {% endif %}
             </div>
             {% empty %}
             <div class="alert alert-info">Aucune leçon disponible.</div>
