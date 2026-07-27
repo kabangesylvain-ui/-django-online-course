@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Course</title>
+</head>
+<body>
+    <h1>Bienvenue sur Online Course</h1>
+    <ul>
+    {% for course in courses %}
+        <li><a href="{% url 'course:course_details' course.id %}">{{ course.name }}</a></li>
+    {% empty %}
+        <li>Aucun cours disponible</li>
+    {% endfor %}
+    </ul>
+    <p><a href="{% url 'admin:index' %}">Administration</a></p>
+</body>
+</html>
