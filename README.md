@@ -17,6 +17,26 @@ Application Django pour la gestion de cours en ligne avec système d'évaluation
 
 ---
 
+### Administration
+![Administration](images/admin.png)
+![Groupes](images/groupes.png)
+![Utilisateurs](images/utilisateurs.png)
+
+### Gestion des cours
+![Cours](images/cours.png)
+![Ajouter un cours](images/ajouter_cours.png)
+![Matières](images/matieres.png)
+![Ajouter matières](images/ajouter_matieres.png)
+
+### Questions
+![Questions](images/question.png)
+![Ajouter questions](images/ajouter_questions.png)
+
+### Examen
+![Soumettre](images/soumettre.png)
+![Soumission](images/soumis.png)
+![Connexion](images/connexion.png)
+![Cours extérieur](images/cours_exterieur.png)
 ## 🛠️ Technologies utilisées
 
 | Catégorie | Technologies |
