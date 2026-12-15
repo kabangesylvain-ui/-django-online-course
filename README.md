@@ -1,250 +1,293 @@
-🎓 OnlineCourse - Plateforme de Gestion de Cours en Ligne (Django)
-Solution complète d'e-learning permettant aux administrateurs de créer des cursus, des leçons et des examens à choix multiples (QCM), avec correction automatique et suivi des soumissions.
+# 🎓 OnlineCourse - Plateforme de Gestion de Cours en Ligne (Django)
 
-https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white
-https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
-https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white
-https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white
-https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
-https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white
+> Application Django complète pour la gestion de cours en ligne, leçons, QCM, évaluation automatique et suivi des soumissions.
 
-🔗 Dépôt GitHub : kabangesylvain-ui/-django-online-course
+[![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
 
-📑 Table des Matières
-🎯 Objectifs du Projet
+🔗 **Dépôt GitHub :** [kabangesylvain-ui/-django-online-course](https://github.com/kabangesylvain-ui/-django-online-course)
 
-📖 Description du Projet
+---
 
-✨ Avantages & Points Forts
+## 📑 Table des Matières
 
-🏗️ Architecture Technique & Modèle de Données
+1. [🎯 Objectifs du Projet](#-objectifs-du-projet)
+2. [📖 Description du Projet](#-description-du-projet)
+3. [✨ Avantages du Projet](#-avantages-du-projet)
+4. [🏗️ Architecture Technique](#️-architecture-technique)
+5. [🗂️ Modèle de Données](#️-modèle-de-données)
+6. [📸 Galerie & Analyse Détaillée des Images](#-galerie--analyse-détaillée-des-images)
+7. [🛠️ Stack Technique](#️-stack-technique)
+8. [🚀 Installation et Lancement](#-installation-et-lancement)
+9. [👨‍💻 Auteur](#-auteur)
 
-📸 Galerie & Analyse Détaillée des Interfaces
+---
 
-Administration & Authentification
+## 🎯 Objectifs du Projet
 
-Gestion des Cours & Leçons
+- Digitaliser la création et la diffusion de cours en ligne.
+- Automatiser l'évaluation des apprenants via des QCM.
+- Offrir un back-office d'administration clair et ergonomique.
+- Assurer la traçabilité complète des soumissions et des scores.
+- Sécuriser les accès via le système de groupes et permissions Django.
 
-Gestion des Questions (QCM)
+---
 
-Évaluation & Soumissions
+## 📖 Description du Projet
 
-Interface Utilisateur / Connexion
+**OnlineCourse** est une application web développée avec **Django** et **Bootstrap 5**. Elle permet à un administrateur de :
 
-🛠️ Stack Technique
+- Créer des **cours** (modules principaux).
+- Découper chaque cours en **leçons** ordonnées.
+- Ajouter des **questions QCM** avec plusieurs choix et identification de la bonne réponse.
+- Enregistrer les **soumissions** des apprenants avec calcul automatique du score et du pourcentage.
+- Gérer les **utilisateurs et groupes** avec des permissions fines.
 
-🚀 Installation et Lancement
+L'interface d'administration est personnalisée pour offrir une expérience moderne et intuitive.
 
-🎯 Objectifs du Projet
-Ce projet a été conçu pour répondre à un besoin concret : digitaliser le processus de formation et d'évaluation.
+---
 
-Offrir aux formateurs un back-office intuitif pour structurer des cours (Matières > Cours > Leçons > Questions).
+## ✨ Avantages du Projet
 
-Automatiser la notation des apprenants grâce à un moteur d'évaluation QCM intégré.
+| Avantage | Bénéfice |
+| :--- | :--- |
+| Back-office personnalisé | Gestion complète sans toucher au code |
+| Inlines dynamiques | Ajout de plusieurs choix directement dans la question |
+| Correction automatique | Calcul instantané du score et du pourcentage |
+| Gestion des rôles | Permissions granulaires via les groupes Django |
+| UI responsive | Compatible mobile, tablette et desktop |
+| Architecture MVT | Code modulaire, maintenable et évolutif |
 
-Assurer une traçabilité complète des soumissions (dates, scores, pourcentages).
+---
 
-Sécuriser l'accès aux fonctionnalités selon le rôle de l'utilisateur (Groupes & Permissions Django).
+## 🏗️ Architecture Technique
 
-📖 Description du Projet
-OnlineCourse est une application web développée avec Django et stylisée avec Bootstrap 5. Elle s'appuie sur l'interface d'administration Django personnalisée (avec le thème Django Jazzmin / personnalisation CSS) pour offrir une expérience d'administration moderne.
+-django-online-course/
+├── cours_en_ligne/ # Configuration Django (settings, urls, wsgi)
+├── cours/ # Application métier (models, views, admin, forms)
+├── images/ # Captures d'écran pour la documentation
+├── templates/ # Templates HTML + Bootstrap 5
+├── manage.py
+├── .gitignore
+├── LICENCE
+└── README.md
 
-Le système gère une hiérarchie pédagogique complète :
 
-Matières / Cours : Création des modules principaux.
+---
 
-Leçons : Découpage du cours en chapitres ordonnés (Order).
+## 🗂️ Modèle de Données
 
-Questions & Choix : Ajout de questions avec plusieurs propositions et identification de la réponse correcte (is_correct).
+- **Course** : `name`, `description`
+- **Lesson** : `course (FK)`, `title`, `description`, `order`
+- **Question** : `lesson (FK)`, `text`
+- **Choice** : `question (FK)`, `choice_text`, `is_correct`
+- **Submission** : `user`, `score`, `submitted_at`
 
-Soumissions : Enregistrement des tentatives des étudiants, calcul automatique du score et affichage du résultat.
+---
 
-✨ Avantages & Points Forts
-Fonctionnalité	Bénéfice Recruteur / Utilisateur
-Back-office sur-mesure	Gestion complète en quelques clics sans toucher au code.
-Inlines dynamiques	Ajout de plusieurs choix (réponses) directement depuis la page de création d'une question.
-Moteur d'évaluation auto	Calcul instantané du score et du pourcentage de réussite lors de la soumission.
-Gestion des rôles	Attribution fine des permissions via les groupes Django.
-UI Responsive	Compatible mobile, tablette et desktop grâce à Bootstrap 5.
-Architecture MVC (MVT)	Code maintenable, modulaire et évolutif.
-🏗️ Architecture Technique & Modèle de Données
-L'application suit l'architecture MVT (Model-View-Template) de Django.
+## 📸 Galerie & Analyse Détaillée des Images
 
-text
-📁 -django-online-course/
-├── 📁 cours_en_ligne/          # Configuration principale Django (settings, urls, wsgi)
-├── 📁 cours/                   # Application métier (Models, Views, Forms, Admin)
-│   ├── models.py               # Modèles : Course, Lesson, Question, Choice, Submission
-│   ├── admin.py                # Personnalisation du back-office
-│   └── views.py                # Logique de soumission et calcul de score
-├── 📁 images/                  # Captures d'écran pour la documentation
-├── 📁 templates/               # Templates HTML + Bootstrap 5
-├── 📄 manage.py                # Point d'entrée CLI Django
-└── 📄 requirements.txt         # Dépendances Python
-🗂️ Modèle de Données (Entités principales)
-Course : name, description (Conteneur racine d'un cours).
+> Chaque image est accompagnée d'une **Explication**, d'une **Analyse**, d'une **Description**, d'un **Résultat** et d'une **Interprétation**.
 
-Lesson : course (FK), title, description, order (Rattachée à un cours).
+---
 
-Question : lesson (FK), text (Rattachée à une leçon).
+### 1. Administration principale
 
-Choice : question (FK), choice_text, is_correct (Boolean) (Réponses possibles).
+![Administration](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Administration.png)
 
-Submission : user, question/lesson, score, submitted_at (Résultat de l'apprenant).
+- **Explication :** Vue d'ensemble du back-office Django personnalisé.
+- **Analyse :** Deux sections principales : *Authentification et Autorisation* et *Cours*. Actions rapides `+ Ajouter` et `Changement`.
+- **Description :** Tableau de bord listant Groupes, Utilisateurs, Cours, Leçons, Questions et Soumissions.
+- **Résultat :** Tous les modules métier sont centralisés sur un seul écran.
+- **Interprétation :** Preuve d'une configuration avancée de `admin.py` et d'une séparation claire entre utilisateurs et contenu pédagogique.
 
-📸 Galerie & Analyse Détaillée des Interfaces
-Chaque capture ci-dessous est analysée pour démontrer la valeur fonctionnelle et technique du projet.
+---
 
-1. Administration & Gestion des Accès
-🖥️ Tableau de bord principal
-https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Administration.png
+### 2. Gestion des Groupes
 
-Description : Vue d'ensemble du back-office Django personnalisé aux couleurs du projet ("Administration Django"). On y retrouve les sections Authentification et Autorisation (Groupes, Utilisateurs) et Cours (Cours, Leçons, Questions, Soumissions).
+![Groupes](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Groupes.png)
 
-Analyse : L'interface centralise tous les modules métier. Les actions rapides (+ Ajouter, Changement) permettent une gestion CRUD immédiate.
+- **Explication :** Liste des groupes d'utilisateurs.
+- **Analyse :** État initial `0 groups`, barre de recherche et bouton `ADD GROUP +`.
+- **Description :** Interface de gestion des rôles.
+- **Résultat :** Base prête pour le contrôle d'accès basé sur les rôles (RBAC).
+- **Interprétation :** Séparation future entre Étudiants, Enseignants et Administrateurs.
 
-Résultat / Interprétation : Preuve d'une configuration avancée de admin.py et d'une séparation claire entre les données utilisateurs et le contenu pédagogique.
+---
 
-👥 Gestion des Groupes (Permissions)
-https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Groupes.png
+### 3. Création d'un Groupe avec Permissions
 
-Description : Liste des groupes d'utilisateurs (état vide "0 groups" à l'initialisation).
+![Ajouter un groupe](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Ajouter.png)
 
-Analyse : Utilisation native du système d'authentification et de permissions de Django pour préparer le contrôle d'accès basé sur les rôles (RBAC).
+- **Explication :** Formulaire `Add group` avec double sélecteur de permissions.
+- **Analyse :** Colonne *Available permissions* / *Chosen permissions* avec filtre de recherche.
+- **Description :** Attribution fine des droits (`Can add`, `Can change`, `Can delete`, `Can view`).
+- **Résultat :** Permissions transférables via les flèches.
+- **Interprétation :** Sécurité granulaire ; aucune action critique sans permission explicite.
 
-Résultat / Interprétation : Base saine pour distinguer les futurs profils Étudiants, Enseignants et Administrateurs.
+---
 
-➕ Création d'un Groupe & Attribution des Permissions
-https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Ajouter.png
+### 4. Connexion / Accès Admin
 
-Description : Formulaire "Add group" avec double sélecteur (Available permissions / Chosen permissions) et filtre de recherche.
+![Connexion](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Connexion.png)
 
-Analyse : L'administrateur peut cocher finement les droits (Can add log entry, Can change group, etc.) et les transférer via les flèches.
+- **Explication :** Écran d'accueil de l'administration.
+- **Analyse :** Vue filtrée selon l'utilisateur connecté (`WELCOME, ADMIN`).
+- **Description :** Accès restreint à *Authentication and Authorization*.
+- **Résultat :** Isolation correcte des vues selon le profil.
+- **Interprétation :** Le système d'authentification Django est correctement exploité.
 
-Résultat / Interprétation : Sécurité granulaire ; aucune action critique n'est accessible sans permission explicite.
+---
 
-🔐 Page d'Authentification / Accès Admin
-https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Connexion.png
+### 5. Liste des Cours / Matières
 
-Description : Écran d'accueil de l'administration restreint à la section Authentication and Authorization.
+![Cours](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/cours.png)
 
-Analyse : Vue filtrée selon les droits de l'utilisateur connecté (WELCOME, ADMIN).
+- **Explication :** Vue de gestion des cours.
+- **Analyse :** Liste des cours avec actions d'ajout et de modification.
+- **Description :** Interface de catalogue des modules.
+- **Résultat :** Cours consultables et modifiables.
+- **Interprétation :** Le formateur peut organiser facilement son catalogue.
 
-Résultat / Interprétation : Isolation correcte des vues selon le profil connecté.
+---
 
-2. Gestion des Cours & Leçons
-➕ Création d'un Cours
-https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Ajouter_cours.png
+### 6. Ajouter un Cours
 
-Description : Formulaire "Add course" comprenant les champs Name et Description (zone de texte).
+![Ajouter un cours](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Ajouter_cours.png)
 
-Analyse : Interface épurée avec barre latérale de navigation rapide permettant de basculer vers Lessons, Questions ou Submissions. Boutons de sauvegarde multiples (SAVE, Save and add another, Save and continue editing).
+- **Explication :** Formulaire `Add course`.
+- **Analyse :** Champs `Name` et `Description`, boutons `SAVE`, `Save and add another`, `Save and continue editing`.
+- **Description :** Création d'un nouveau cours.
+- **Résultat :** Enregistrement rapide et enchaînement fluide.
+- **Interprétation :** Optimisation du flux de travail pour la saisie en série.
 
-Résultat / Interprétation : Optimisation du flux de travail pour les formateurs qui saisissent plusieurs cours à la suite.
+---
 
-📚 Liste des Leçons (Matières)
-https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Mati%C3%A8res.png
+### 7. Liste des Leçons / Matières
 
-Description : Vue "Select lesson to change" affichant 0 leçons au départ, avec barre de recherche et bouton ADD LESSON +.
+![Matières](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Matières.png)
 
-Analyse : Le terme "Matières" dans l'onglet correspond à la gestion des leçons rattachées aux cours.
+- **Explication :** Vue `Select lesson to change`.
+- **Analyse :** `0 lessons`, recherche et bouton `ADD LESSON +`.
+- **Description :** Gestion des leçons rattachées aux cours.
+- **Résultat :** Structure hiérarchique fonctionnelle.
+- **Interprétation :** Prête à recevoir le contenu pédagogique.
 
-Résultat / Interprétation : Structure hiérarchique fonctionnelle prête à recevoir le contenu.
+---
 
-➕ Création d'une Leçon (Matière)
-https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Ajouter_mati%C3%A8res.png
+### 8. Ajouter une Leçon / Matière
 
-Description : Formulaire "Add lesson" avec sélecteur Course (FK), Title, Description, Order (entier) et une section inline QUESTIONS en bas.
+![Ajouter une matière](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Ajouter_matières.png)
 
-Analyse : La relation clé étrangère vers Course est illustrée par les icônes d'édition/ajout rapide à côté du menu déroulant. Le champ Order permet de trier les leçons.
+- **Explication :** Formulaire `Add lesson`.
+- **Analyse :** Sélecteur `Course`, `Title`, `Description`, `Order`, et inline `QUESTIONS`.
+- **Description :** Création d'une leçon liée à un cours.
+- **Résultat :** Le champ `Order` permet le séquencement.
+- **Interprétation :** Modélisation efficace du parcours pédagogique.
 
-Résultat / Interprétation : Modélisation efficace du séquencement pédagogique ; l'inline permet même d'entrevoir l'ajout de questions directement liées.
+---
 
-3. Gestion des Questions (QCM)
-❓ Liste des Questions
-https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Question.png
+### 9. Liste des Questions
 
-Description : Interface "Select question to change" avec recherche et bouton ADD QUESTION +.
+![Questions](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Question.png)
 
-Analyse : Accès rapide à la banque de questions.
+- **Explication :** Vue `Select question to change`.
+- **Analyse :** Recherche et bouton `ADD QUESTION +`.
+- **Description :** Banque de questions.
+- **Résultat :** Accès rapide aux questions existantes.
+- **Interprétation :** Catalogue d'examens évolutif.
 
-Résultat / Interprétation : Permet une gestion évolutive du catalogue d'examens.
+---
 
-➕ Création d'une Question avec Choix Multiples
-https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Ajouter_questions.png
+### 10. Ajouter une Question QCM
 
-Description : Formulaire "Add question" : sélecteur Lesson, champ Question text, et tableau inline CHOIX avec 3 lignes contenant Choice text, case à cocher IS CORRECT, et bouton supprimer. Lien + Add another Choice.
+![Ajouter une question](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Ajouter_questions.png)
 
-Analyse : C'est le cœur du système QCM. L'utilisation d'un TabularInline (ou équivalent) dans Django Admin permet de créer la question et toutes ses réponses en une seule transaction.
+- **Explication :** Formulaire `Add question`.
+- **Analyse :** Sélecteur `Lesson`, `Question text`, tableau `CHOIX` avec `Choice text`, `IS CORRECT`, `DELETE?`, et `+ Add another Choice`.
+- **Description :** Création d'une question et de ses réponses en une seule transaction.
+- **Résultat :** Le formateur coche directement la bonne réponse.
+- **Interprétation :** Cœur du système QCM ; ergonomie élevée grâce aux inlines.
 
-Résultat / Interprétation : Haute ergonomie ; le formateur coche directement la ou les bonnes réponses (is_correct) sans gérer manuellement les IDs.
+---
 
-4. Évaluation & Soumissions
-📝 Liste et Suivi des Soumissions
-https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Soumettre.png
+### 11. Soumissions / Évaluation
 
-Description : Vue "Select submission to change" avec panneau latéral FILTER (Show counts, By submitted at : Any date, Today, Past 7 days, etc.).
+![Soumettre](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Soumettre.png)
 
-Analyse : Le système enregistre chaque tentative de l'apprenant avec un horodatage (submitted_at). Les filtres temporels permettent de suivre l'activité récente.
+- **Explication :** Vue `Select submission to change`.
+- **Analyse :** Panneau `FILTER` avec `Show counts`, `By submitted at` (Any date, Today, Past 7 days, This month, This year).
+- **Description :** Suivi des tentatives des apprenants.
+- **Résultat :** Horodatage et filtres temporels disponibles.
+- **Interprétation :** Traçabilité complète ; analyse des performances par période.
 
-Résultat / Interprétation : Traçabilité complète des résultats ; l'administrateur peut analyser les performances par période.
+---
 
-📊 Détail / Validation d'une Soumission
-(Note : Le fichier Soumission.png complète la vue Soumettre.png)
-https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Soumission.png
+### 12. Détail d'une Soumission
 
-Description : Vue complémentaire des soumissions permettant de consulter les résultats individuels.
+![Soumission](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Soumission.png)
 
-Analyse : Après validation, le backend compare les choix sélectionnés avec is_correct=True et calcule le pourcentage.
+- **Explication :** Vue complémentaire des soumissions.
+- **Analyse :** Consultation des résultats individuels.
+- **Description :** Comparaison des choix avec `is_correct=True`.
+- **Résultat :** Score et pourcentage calculés automatiquement.
+- **Interprétation :** Notation automatisée, sans correction manuelle.
 
-Résultat / Interprétation : Automatisation complète de la notation, supprimant le besoin de correction manuelle.
+---
 
-5. Interface Utilisateur / Connexion
-🌐 Vue Externe du Cours
-https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Cours_ext%C3%A9rieur.png
+### 13. Vue Externe du Cours
 
-Description : Aperçu de l'interface côté apprenant / vue publique du cours.
+![Cours extérieur](https://raw.githubusercontent.com/kabangesylvain-ui/-django-online-course/main/images/Cours_extérieur.png)
 
-Analyse : Utilisation des templates Bootstrap pour un rendu propre et responsive.
+- **Explication :** Aperçu côté apprenant.
+- **Analyse :** Rendu Bootstrap responsive.
+- **Description :** Espace de consultation des cours.
+- **Résultat :** Interface propre et lisible.
+- **Interprétation :** Séparation claire entre back-office et espace apprenant.
 
-Résultat / Interprétation : Séparation claire entre le back-office d'administration et l'espace de consultation/évaluation.
+---
 
-🛠️ Stack Technique
-Catégorie	Technologies
-Backend	Python 3.x, Django (MVT, ORM, Admin personnalisé)
-Frontend	HTML5, CSS3, Bootstrap 5, JavaScript
-Base de données	SQLite3 (développement) — compatible PostgreSQL/MySQL en production
-Sécurité	Authentification Django, CSRF, Hachage des mots de passe, Permissions
-Versioning	Git, GitHub
-Environnement	Visual Studio Code
-🚀 Installation et Lancement
-1. Cloner le dépôt
-bash
+## 🛠️ Stack Technique
+
+| Catégorie | Technologies |
+| :--- | :--- |
+| **Backend** | Python 3, Django (MVT, ORM, Admin personnalisé) |
+| **Frontend** | HTML5, CSS3, Bootstrap 5, JavaScript |
+| **Base de données** | SQLite3 (dev) — PostgreSQL/MySQL possible en prod |
+| **Sécurité** | Authentification Django, CSRF, Permissions |
+| **Versioning** | Git, GitHub |
+| **Environnement** | Visual Studio Code |
+
+---
+
+## 🚀 Installation et Lancement
+
+### 1. Cloner le dépôt
+```bash
 git clone https://github.com/kabangesylvain-ui/-django-online-course.git
 cd --django-online-course
-2. Créer et activer un environnement virtuel
+
+2. Environnement virtuel
 bash
 python -m venv venv
-# Windows
-venv\Scripts\activate
-# macOS / Linux
-source venv/bin/activate
-3. Installer les dépendances
+venv\Scripts\activate      # Windows
+source venv/bin/activate   # macOS / Linux
+3. Dépendances
 bash
 pip install django
-# ou si un fichier requirements.txt est présent :
-pip install -r requirements.txt
-4. Appliquer les migrations et créer un super-utilisateur
+4. Migrations & super-utilisateur
 bash
 python manage.py makemigrations
 python manage.py migrate
 python manage.py createsuperuser
-5. Lancer le serveur de développement
+5. Lancer le serveur
 bash
 python manage.py runserver
-Accédez ensuite à :
-
-Back-office Admin : http://127.0.0.1:8000/admin/
+Admin : http://127.0.0.1:8000/admin/
 
 Application : http://127.0.0.1:8000/
 
@@ -254,5 +297,3 @@ Kabange Sylvain
 GitHub : @kabangesylvain-ui
 
 Projet : OnlineCourse Django
-
-Développé avec passion pour l'apprentissage en ligne. 🚀
